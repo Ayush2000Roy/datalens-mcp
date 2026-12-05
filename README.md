@@ -49,7 +49,7 @@ flowchart LR
 
 ### 1. Clone & Set Up Environment
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/datalens-mcp.git
+git clone https://github.com/Ayush2000Roy/datalens-mcp.git
 cd datalens-mcp
 python -m venv .venv
 ```
@@ -121,6 +121,8 @@ datalens-mcp/
 ├── evals/
 │   ├── dataset.jsonl          # 10-case golden trajectory & outcome benchmark
 │   └── run_evals.py           # Automated replay evaluator with pass^k metrics
+├── assets/
+│   └── demo.gif
 ├── .env.example
 └── pyproject.toml
 ```
