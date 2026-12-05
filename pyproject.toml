@@ -3,6 +3,7 @@ requires = ["setuptools>=69.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = { text = "MIT" }
 name = "datalens-mcp"
 version = "0.1.0"
 description = "Framework-free, MCP-native local SQL and CSV analytics agent with HITL guardrails."

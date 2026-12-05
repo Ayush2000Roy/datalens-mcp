@@ -1,14 +1,15 @@
 # DataLens MCP
 
+[![CI](https://github.com/Ayush2000Roy/datalens-mcp/actions/workflows/ci.yaml/badge.svg)](https://github.com/Ayush2000Roy/datalens-mcp/actions/workflows/ci.yaml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![MCP](https://img.shields.io/badge/protocol-MCP-purple)
-![Ruff](https://img.shields.io/badge/lint-ruff-261230)
+![Code Style](https://img.shields.io/badge/Lint-Ruff-purple)
 ![Tests](https://img.shields.io/badge/tests-pytest-green)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **DataLens MCP** is a framework-free, provider-agnostic agentic CLI for local SQLite and CSV analytics, built on the **Model Context Protocol (MCP)**. It decouples LLM orchestration from local data tools while enforcing defense-in-depth execution guardrails: engine-level read-only SQLite access, path-traversal protection, Pydantic v2 schema validation, and annotation-driven Human-in-the-Loop (HITL) approval gates.
 
-<!-- Record a 20-second terminal GIF with VHS or ScreenToGif and save to assets/demo.gif -->
-<!-- ![DataLens MCP Demo](assets/demo.gif) -->
+![DataLens MCP Demo](assets/demo.gif)
 
 ---
 
