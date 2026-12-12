@@ -1,5 +1,6 @@
 # DataLens MCP
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/ayush2000roy-datalens-mcp-n7y4s4?v=7899afb6ea520b55214e6f3e7edee1df)](https://m8ven.ai/mcp/ayush2000roy-datalens-mcp-n7y4s4?s=readme)
 [![CI](https://github.com/Ayush2000Roy/datalens-mcp/actions/workflows/ci.yaml/badge.svg)](https://github.com/Ayush2000Roy/datalens-mcp/actions/workflows/ci.yaml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![MCP](https://img.shields.io/badge/protocol-MCP-purple)
